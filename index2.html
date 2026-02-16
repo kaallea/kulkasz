@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kulkas</title>
+  <link rel="icon" href="https://i.pinimg.com/originals/cf/a5/f8/cfa5f82d117e804a9e59dc7782b155b3.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+    img {
+      width: 300px;
+      height: auto;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    p {
+      margin-top: 10px;
+      font-size: 16px;
+      font-weight: 500;
+      color: #000;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <img id="kulkas" src="https://i.pinimg.com/736x/85/a6/38/85a63809bde60901763a849c1fb2bf1d.jpg" alt="image">
+  <p id="caption">click to open</p>
+
+  <script>
+    const img = document.getElementById("kulkas");
+    const caption = document.getElementById("caption");
+    let toggled = false;
+
+    img.addEventListener("click", () => {
+      toggled = !toggled;
+      img.src = toggled ? "https://i.pinimg.com/736x/56/1a/58/561a58069238edee8c9d80f0ce6849cf.jpg" : "https://i.pinimg.com/736x/85/a6/38/85a63809bde60901763a849c1fb2bf1d.jpg";
+      caption.textContent = toggled ? "click to close" : "click to open";
+    });
+  </script>
+</body>
+</html>
